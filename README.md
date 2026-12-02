@@ -16,7 +16,11 @@ I’d rather try and learn than let it pass. Embrace, build, grow.
 <br />
 
 ## Activity
+2026.09~Now **Learning at University** - Seoul Cyber ​​University (Department of Artificial Intelligence)
+
 2025.07~2026.09 **Developer in [@missgoAuctionTeam](https://github.com/missgoAuctionTeam) [@triplenine-holdings](https://github.com/triplenine-holdings)** - Company account [@leesh0709](https://github.com/hyun-2u)
+
+2023.03~2026.01 **High school graduation** - Busan Software Meister High School
 
 <br />
 
