@@ -15,7 +15,7 @@ I’d rather try and learn than let it pass. Embrace, build, grow.
 
 <br />
 
-## Now
+## Activity
 2025.07~2026.09 **Developer in [@missgoAuctionTeam](https://github.com/missgoAuctionTeam) [@triplenine-holdings](https://github.com/triplenine-holdings)** - Company account [@leesh0709](https://github.com/hyun-2u)
 
 <br />
