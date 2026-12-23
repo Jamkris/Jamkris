@@ -42,9 +42,9 @@
 ## Activity & Overview
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Jamkris/Github-Profile-Studio/blob/main/dist/activity-commits-dark.svg" />
-  <img alt="Commit Activity" src="https://github.com/Jamkris/Github-Profile-Studio/blob/main/dist/activity-commits-dark.svg" width="416px" />
+  <img alt="Commit Activity" src="https://github.com/Jamkris/Github-Profile-Studio/blob/main/dist/activity-commits-light.svg" width="416px" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Jamkris/Github-Profile-Studio/blob/main/dist/activity-overview-dark.svg" />
-  <img alt="GitHub Overview" src="https://github.com/Jamkris/Github-Profile-Studio/blob/main/dist/activity-overview-dark.svg" width="416px" />
+  <img alt="GitHub Overview" src="https://github.com/Jamkris/Github-Profile-Studio/blob/main/dist/activity-overview-light.svg" width="416px" />
 </picture>
